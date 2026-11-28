@@ -1,0 +1,2 @@
+# amanni-app
+my application
