@@ -1,0 +1,135 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  padding: 20px;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0 25px;
+}
+
+.logo {
+  background: #16a085;
+  padding: 15px;
+  border-radius: 15px;
+  font-size: 30px;
+}
+
+h1, h2, p {
+  margin-top: 5px;
+}
+
+header p {
+  color: #aab5c5;
+}
+
+.card {
+  background: #1c293b;
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px #0003;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #cbd5e1;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #34445b;
+  border-radius: 10px;
+  background: #101827;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 13px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.swap {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  background: #34445b;
+  color: white;
+}
+
+.convert {
+  width: 100%;
+  margin-top: 20px;
+  background: #16a085;
+  color: white;
+  font-weight: bold;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  background: #101827;
+}
+
+.result p {
+  color: #aab5c5;
+}
+
+.result h2 {
+  color: #2ee6b5;
+  font-size: 28px;
+  overflow-wrap: anywhere;
+}
+
+.copy {
+  background: #34445b;
+  color: white;
+  width: 100%;
+}
+
+.clear {
+  background: #a93226;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.history-item {
+  padding: 12px;
+  background: #101827;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  color: #8492a6;
+  padding: 15px;
+}
+
+button:active {
+  transform: scale(.98);
+}
